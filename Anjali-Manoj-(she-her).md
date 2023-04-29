@@ -20,12 +20,15 @@ Awards and recognition: Dean’s List 11/11 quarters
 
 ## SKILLS AND EXPERTISE 
 
-* Engineering Geology                 * Python / R / Matlab
-* Structural Geology                  * Technical Writing
-* Geomechanics                        * Adobe Premiere Pro
-* Natural Hazards                     * Outreach & Education
+* Engineering Geology                 
+* Structural Geology                  
+* Geomechanics                        
+* Natural Hazards                     
 * ArcGIS / QGIS / LiDAR
-
+* Python / R / Matlab
+* Technical Writing
+* Adobe Premiere Pro
+* Outreach & Education
 
 
 ## WORK EXPERIENCE
