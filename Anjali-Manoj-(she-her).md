@@ -1,15 +1,16 @@
-Anjali Manoj (she/her) 
 Seattle, WA | anj.manoj44@gmail.com | 206-354-0780 
 _________________________________________________________________________________________________________
 
-EDUCATION 
-University of Washington                                                                                                                      Seattle, WA                                                                                               
+*EDUCATION* 
+
+*University of Washington*                                                                                                                    Seattle, WA                                                                                               
 Bachelor of Science (Major: Earth and Space Sciences, Minor: Data Science)                                                           Graduating June 2023
 Engineering Geology Capstone; Cumulative GPA 3.84
 Awards and recognition: Dean’s List 11/11 quarters
 
 
-ACTIVITIES
+*ACTIVITIES*
+
 * Member of Association of Environmental & Engineering Geologists (AEG) Puget Sound Chapter 
 * Secretary of UW-ESS GeoClub (2022-Present); Member of GeoClub (since 2019)
 * Member of American Geophysical Union (2022-Present)
@@ -17,7 +18,7 @@ ACTIVITIES
 * Avid Plant ID enthusiast + Tide Pooler
 
 
-SKILLS AND EXPERTISE 
+*SKILLS AND EXPERTISE* 
 
 * Engineering Geology
 * Structural Geology
