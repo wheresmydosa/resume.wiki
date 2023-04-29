@@ -1,15 +1,15 @@
 Seattle, WA | anj.manoj44@gmail.com | 206-354-0780 
 _________________________________________________________________________________________________________
 
-*EDUCATION* 
+## EDUCATION 
 
-*University of Washington*                                                                                                                    Seattle, WA                                                                                               
+**University of Washington**                                                                                                                  Seattle, WA                                                                                               
 Bachelor of Science (Major: Earth and Space Sciences, Minor: Data Science)                                                           Graduating June 2023
 Engineering Geology Capstone; Cumulative GPA 3.84
 Awards and recognition: Dean’s List 11/11 quarters
 
 
-*ACTIVITIES*
+## ACTIVITIES
 
 * Member of Association of Environmental & Engineering Geologists (AEG) Puget Sound Chapter 
 * Secretary of UW-ESS GeoClub (2022-Present); Member of GeoClub (since 2019)
@@ -18,47 +18,43 @@ Awards and recognition: Dean’s List 11/11 quarters
 * Avid Plant ID enthusiast + Tide Pooler
 
 
-*SKILLS AND EXPERTISE* 
+## SKILLS AND EXPERTISE 
 
-* Engineering Geology
-* Structural Geology
-* Geomechanics
-* Natural Hazards
-* ArcGIS / QGIS / LiDAR
-* Python / R / Matlab
-* Technical Writing
-* Adobe Premiere Pro
-* Outreach & Education
+| Engineering Geology   | Python / R / Matlab  |
+| Structural Geology    | Technical Writing    |
+| Geomechanics          | Adobe Premiere Pro   |
+| Natural Hazards       | Outreach & Education |
+| ArcGIS / QGIS / LiDAR |
 
 
-WORK EXPERIENCE
+## WORK EXPERIENCE
 
-Pacific Northwest Seismic Network (PNSN)                                                                                                      Seattle, WA
-Lab and Outreach Assistant                                                                                                          August 2022 - Present
+**Pacific Northwest Seismic Network (PNSN)**                                                                                                  Seattle, WA
+_Lab and Outreach Assistant_                                                                                                        August 2022 - Present
 * Prepare seismic station maps, hazard maps and other visual products as well as outreach material for Congressional, Legislative and Tribal Nation outreach meetings using ArcGIS and QGIS.
 * Perform GIS related queries including obtaining layers and datasets according to requests by PNSN staff.
 * Organize and revise location data for over 250 seismic stations to ease retrieval of information by PNSN seismologists and field engineers.
 * Handle PNSN external engagement activities through media as well as outreach events at schools and community events.
 
-UW College of the Environment Dean’s Office                                                                                                   Seattle, WA
-Career Services and Academic Affairs Program Assistant                                                                             April 2021 - June 2022
+**UW College of the Environment Dean’s Office**                                                                                               Seattle, WA
+_Career Services and Academic Affairs Program Assistant_                                                                           April 2021 - June 2022
 * Managed and planned major annual events for the College, both in-person and virtual (Environmental Career Fair, Future Student Visit Day, Admitted Student Preview Days, etc.)
 * Produced content and marketing materials for various events and initiatives hosted by the College.
 * Updated website pages owned by the Academic Affairs teams daily.
 * Managed two Academic Affairs inboxes and coordinated responses within the Dean’s office. 
 * Coordinated the Student Ambassador Program through training new recruits, organizing supplies for tabling events, scheduling, correspondence with Ambassadors, tracking program results and meeting logistics.
 
-PROJECTS/RESEARCH
+## PROJECTS/RESEARCH
 
-“Comparison of Coastal Bluff Retreat between bluffs at Dungeness and Sequim Bay” (Ongoing project)
-With Prof. Kathy Troost & Daniel Cruz                                                                                                         Seattle, WA
+**“Comparison of Coastal Bluff Retreat between bluffs at Dungeness and Sequim Bay” (Ongoing project)**
+_With Prof. Kathy Troost & Daniel Cruz_                                                                                                       Seattle, WA
 ESS 490 Advanced Field Investigations Project                                                                                       April 2023 - May 2023
 * Performed office study to gather background information of both sites including land use, drift cell patterns, oceanographic influences on bluff stability and google earth temporal observations of bluff crests.  
 * Conducted field reconnaissance of both sites to study and produce bluff profile and beach transect.
 * Produced technical memo analyzing major factors affecting bluff retreat observed at each site to determine rate of retreat. 
 
-“Deep seated landslide susceptibility mapping of a subsection of the Hoh River” (Ongoing project)
-With Ruben De La Calle & Prof. Steven Walters                                                                                                 Seattle, WA
+**“Deep seated landslide susceptibility mapping of a subsection of the Hoh River” (Ongoing project)**
+_With Ruben De La Calle & Prof. Steven Walters_                                                                                               Seattle, WA
 ESS 521 Advanced Geospatial Analysis with Python Project                                                                           March 2023 - June 2023 
 * Updating De La Calle’s landslide inventory based on the 2012-2013 lidar dataset of a subsection of the river mile 16-28 section of the Hoh River by using the 2023 lidar dataset to map out new landslides that occurred in the time interval between the collection of the two datasets.
 * Perform various geomorphic analysis to produce landslide susceptibility maps of the subsection, likely with a GIS-based Python toolbox through ArcGIS API for Python.
